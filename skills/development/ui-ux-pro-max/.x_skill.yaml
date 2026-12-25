@@ -18,4 +18,4 @@ source:
   repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
   path: .claude/skills/ui-ux-pro-max
   ref: main
-  syncedCommit: 26c1ca9b3fe6dd9fc50f51f924ee179800bd9444
+  syncedCommit: 91feba57786a35c2b397ce060ed9075f0179b447
